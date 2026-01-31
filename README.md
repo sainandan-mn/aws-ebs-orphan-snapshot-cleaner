@@ -81,37 +81,23 @@ In production AWS environments, this can lead to **measurable monthly cost savin
 
 ---
 
-## Project Structure
-aws-ebs-orphan-snapshot-cleaner/
-│
-├── ebs_cost_optimizer.py
-├── README.md
-└── screenshots/
-├── architecture_diagram.png
-├── 01_eventbridge_scheduler.png
-├── 02_lambda_trigger_mapping.png
-├── 03_cloudwatch_execution_logs.png
-├── 04_ebs_snapshots_before_cleanup.png
-└── 05_ebs_snapshots_after_cleanup.png
-
----
 
 ## Proof of Execution
 
 ### EventBridge Scheduler
-![EventBridge](screenshots/01_eventbridge_scheduler.png)
+![EventBridge](screenshots/01_eventbridge_scheduler.png.jpg)
 
 ### Lambda Trigger Mapping
-![Lambda](screenshots/02_lambda_trigger_mapping.png)
+![Lambda](screenshots/02_lambda_trigger_mapping.png.jpg)
 
 ### CloudWatch Execution Logs
-![Logs](screenshots/03_cloudwatch_execution_logs.png)
+![Logs](screenshots/03_cloudwatch_execution_logs.png.jpg)
 
 ### Snapshots Before Cleanup
-![Before](screenshots/04_ebs_snapshots_before_cleanup.png)
+![Before](screenshots/04_ebs_snapshots_before_cleanup.png.jpg)
 
 ### Snapshots After Cleanup
-![After](screenshots/05_ebs_snapshots_after_cleanup.png)
+![After](screenshots/05_ebs_snapshots_after_cleanup.png.jpg)
 
 ---
 
